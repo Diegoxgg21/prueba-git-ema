@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas</title>
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header class="encabezado">
+            <h1>📋 Mi Gestor de Tareas</h1>
+            <p class="subtitulo">Organiza tu día de forma eficiente</p>
+        </header>
+
+        <div class="seccion-entrada">
+            <input 
+                type="text" 
+                id="inputTarea" 
+                class="input-tarea" 
+                placeholder="Escribe una nueva tarea..."
+                autocomplete="off"
+            >
+            <select id="categoriaTarea" class="select-categoria">
+                <option value="trabajo">💼 Trabajo</option>
+                <option value="personal">🏠 Personal</option>
+                <option value="salud">💪 Salud</option>
+                <option value="compras">🛒 Compras</option>
+            </select>
+            <button id="btnAgregar" class="btn btn-agregar">Agregar</button>
+        </div>
+
+        <div class="filtros">
+            <button class="btn-filtro activo" data-filtro="todas">Todas</button>
+            <button class="btn-filtro" data-filtro="pendientes">Pendientes</button>
+            <button class="btn-filtro" data-filtro="completadas">Completadas</button>
+        </div>
+
+        <div class="contador">
+            <span>Pendientes: <strong id="contadorPendientes">0</strong></span>
+            <span>Completadas: <strong id="contadorCompletadas">0</strong></span>
+        </div>
+
+        <ul id="listaTareas" class="lista-tareas">
+            <!-- Las tareas se agregaran aquí dinámicamente -->
+        </ul>
+
+        <button id="btnLimpiar" class="btn btn-limpiar">Limpiar Completadas</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
